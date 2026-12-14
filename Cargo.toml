@@ -44,7 +44,7 @@ nalgebra = { version = "0.35", default-features = false, features = [
 serde_test = "1.0.177"
 
 [target.'cfg(any(unix, windows))'.dev-dependencies]
-if-addrs = { version = "0.15", features = ["link-local"] }
+if-addrs = { version = "0.16", features = ["link-local"] }
 
 [lints.rust]
 unexpected_cfgs = { level = "warn", check-cfg = ["cfg(docsrs)"] }
